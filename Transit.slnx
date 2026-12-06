@@ -1,8 +1,10 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/Transit.Fares/Transit.Fares.csproj" />
+    <Project Path="src/Transit.Simulator/Transit.Simulator.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Transit.Fares.Tests/Transit.Fares.Tests.csproj" />
+    <Project Path="tests/Transit.Simulator.Tests/Transit.Simulator.Tests.csproj" />
   </Folder>
 </Solution>
